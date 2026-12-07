@@ -60,8 +60,6 @@ json-server src/db.json
 
 JSON Server 1.x watches for file changes by default, so the `--watch` flag is no longer needed.
 
-If port 3000 is already in use on your machine, run `json-server src/db.json --port 3001` and use `http://localhost:3001/locations` in place of `http://localhost:3000/locations` in the rest of this exercise.
-
 </details>
 
 ## Update service to use web server instead of local array
