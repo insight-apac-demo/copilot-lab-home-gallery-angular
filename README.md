@@ -15,15 +15,15 @@ Inside the `labs` folder you will find a number of markdown files that contain t
 
 Filename | Description
 --- | ---
-[exercise-1.md](</labs/exercise-1.md>) | Running Angular App
-[exercise-2.md](</labs/exercise-2.md>) | Add routes to the application
-[exercise-3.md](</labs/exercise-3.md>) | Integrate details page into application
-[exercise-4.md](</labs/exercise-4.md>) | Adding a form to your Angular app
-[exercise-5.md](</labs/exercise-5.md>) | Add the search feature to your app
-[exercise-6.md](</labs/exercise-6.md>) | Add HTTP communication to your app
-[exercise-7.md](</labs/exercise-7.md>) | Building tests
-[exercise-8.md](</labs/exercise-8.md>) | Create a Dockerfile
-[exercise-9.md](</labs/exercise-9.md>) | Document the code
+[exercise-1.md](labs/exercise-1.md) | Running Angular App
+[exercise-2.md](labs/exercise-2.md) | Add routes to the application
+[exercise-3.md](labs/exercise-3.md) | Integrate details page into application
+[exercise-4.md](labs/exercise-4.md) | Adding a form to your Angular app
+[exercise-5.md](labs/exercise-5.md) | Add the search feature to your app
+[exercise-6.md](labs/exercise-6.md) | Add HTTP communication to your app
+[exercise-7.md](labs/exercise-7.md) | Building tests
+[exercise-8.md](labs/exercise-8.md) | Create a Dockerfile
+[exercise-9.md](labs/exercise-9.md) | Document the code
 
 ## Project Structure
 

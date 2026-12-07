@@ -14,6 +14,7 @@ Assume you are new to Angular framework and do not know how to execute Angular p
  
 - Review the instruction provided by copilot
 - Follow these steps to run the `Home Gallery` Angular app.
+- If you see a warning that your version of Node is not supported by Angular, you can ignore it. The app still runs (Node 20 or 22 LTS avoids the warning).
 - Once the Angular project is running, you should see the following web page in your browser.
 
 ![alt text](imgs/exec1-app.png)
@@ -37,4 +38,4 @@ There are many other things that Copilot can help you with. Feel free to explore
 
 
 ---------------
-[Previous](./Readme.md) | [Next](./exercise-2.md)
+[Previous](../README.md) | [Next](./exercise-2.md)

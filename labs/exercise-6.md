@@ -18,6 +18,8 @@ Ask copilot how to `Install json-server from npm`. You can use the `terminal` sh
 npm install -g json-server
 ```
 
+If you can't install global packages on your machine, you can skip the install and use `npx json-server` instead of `json-server` in the commands below.
+
 </details>
 
 In the root directory of your project, find `src/db.json` file. This is where you will store the data for the json-server. Open `db.json` and ask copilot to generate 10 more records based on the existing record. Copilot should generate more elements in the same structure.
@@ -53,8 +55,12 @@ Save this file. Time to test your configuration. From the command line, at the r
   <summary>Hint - Possible Solution</summary>
 
 ```
-json-server --watch db.json
+json-server src/db.json
 ```
+
+JSON Server 1.x watches for file changes by default, so the `--watch` flag is no longer needed.
+
+If port 3000 is already in use on your machine, run `json-server src/db.json --port 3001` and use `http://localhost:3001/locations` in place of `http://localhost:3000/locations` in the rest of this exercise.
 
 </details>
 
